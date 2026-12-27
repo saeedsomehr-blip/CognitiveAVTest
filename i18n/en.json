@@ -1,0 +1,19 @@
+{
+  "title": "Audio-Visual Cognitive Task",
+  "continue": "Press {key} to start.",
+  "quit_hint": "Press {key} to quit.",
+  "final_practice_intro": "Practice trials ({count})",
+  "final_motor_instruction": "Visual task · Target letter\n\nOnly the letter {target} appears.\nAs soon as you see it, press Left Arrow with your index finger.\nRelease the key after each response.",
+  "final_motor_nontarget_instruction": "Visual task · Other letters\n\nOnly letters other than {target} appear.\nAs soon as you see a letter, press Right Arrow with your middle finger.\nRelease the key after each response.",
+  "final_motor_audio_instruction": "Auditory task · Target letter\n\nYou will hear only the letter {target}.\nAs soon as you hear it, press Left Arrow with your index finger.\nRelease the key after each response.",
+  "final_motor_audio_nontarget_instruction": "Auditory task · Other letters\n\nYou will hear only letters other than {target}.\nAs soon as you hear a letter, press Right Arrow with your middle finger.\nRelease the key after each response.",
+  "final_audio_fallback_notice": "SoundDevice is active. Audio playback can lag behind the display.",
+  "final_motor_audio_premature_warning": "Wait until you hear the letter before pressing the key.",
+  "final_motor_premature_warning": "Wait until the letter appears before pressing the key.",
+  "final_motor_wrong_key_left": "Press Left Arrow with your index finger.",
+  "final_motor_wrong_key_right": "Press Right Arrow with your middle finger.",
+  "final_visual_baseline_instruction": "Visual letter detection\n\nWhen you see {target}, press Left Arrow with your index finger.\nDo not press a key for any other letter.",
+  "final_audio_baseline_instruction": "Auditory letter detection\n\nWhen you hear {target}, press Left Arrow with your index finger.\nDo not press a key for any other letter.",
+  "final_bimodal_segment_instruction": "Visual or auditory letter detection\n\nEach trial presents one letter that you will see or hear.\nFor {target}, press Left Arrow with your index finger.\nFor any other letter, press Right Arrow with your middle finger.",
+  "final_cross_modal_segment_instruction": "Simultaneous visual and auditory letters\n\nIn each trial, you will see one letter and hear one letter.\nIf both letters are {target}, press Left Arrow with your index finger.\nFor any other pair, press Right Arrow with your middle finger."
+}

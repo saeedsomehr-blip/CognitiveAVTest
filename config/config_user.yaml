@@ -1,0 +1,96 @@
+app:
+  name: CognitiveAVTest
+  version: 8.0.0
+  language: en
+protocol: final_v2
+paths:
+  data_raw_dir: data/raw
+  data_summary_dir: data/summary
+  data_events_dir: data/events
+  fixed_audio_bank_dir: stimuli/audio_bank
+keys:
+  ui_continue: space
+  ui_quit: q
+eeg:
+  enabled: true
+  response_triggers_enabled: true
+  port: COM17
+  baudrate: 9600
+  timeout_s: 0.1
+  write_timeout_s: 0.005
+  fail_if_unavailable: true
+  codes:
+    motor: 10
+    motor_nontarget: 11
+    motor_audio: 12
+    motor_audio_nontarget: 13
+    base_visual_target: 20
+    base_visual_nontarget: 21
+    base_audio_target: 30
+    base_audio_nontarget: 31
+    bimodal_visual_target: 40
+    bimodal_visual_nontarget: 41
+    bimodal_audio_target: 42
+    bimodal_audio_nontarget: 43
+    cross_modal_both_targets: 50
+    cross_modal_visual_target_only: 51
+    cross_modal_audio_target_only: 52
+    cross_modal_neither_target: 53
+    response_left: 60
+    response_right: 61
+stimuli:
+  letters:
+  - B
+  - U
+  - X
+  - A
+  - N
+  - Y
+  - Z
+final_protocol:
+  warmup_enabled: true
+  target_letter: B
+  stim_duration_s: 0.5
+  visual_mask_duration_s: 0.016
+  auditory_mask_duration_s: 0.0
+  auditory_mask_volume: 0.6
+  visual_mask_contrast: 0.35
+  visual_mask_grid: 64
+  gap_min_s: 0.7
+  gap_max_s: 1.0
+  fixation_duration_s: 0.25
+  revision: final_v8_first_response_eeg
+  target_proportion: 0.25
+  baseline_trials: 5
+  bimodal_trials: 30
+  cross_modal_trials: 30
+  minimum_valid_rt_s: 0.1
+  motor:
+    method: fixed_valid
+    valid_responses: 10
+    practice_trials: 5
+    max_attempts: 15
+    response_timeout_s: 2.0
+    premature_warning_duration_s: 1.0
+display:
+  fullscreen: true
+  screen: 0
+  refresh_hz: 60.0
+  bg_color:
+  - 0.0
+  - 0.0
+  - 0.0
+  text_color:
+  - 1.0
+  - 1.0
+  - 1.0
+  font: Arial
+  text_height: 0.12
+  fixation: +
+  fixation_height: 0.12
+audio:
+  library: ptb
+  volume: 1.0
+  sample_rate_hz: 48000
+  fallback_sample_rates_hz: []
+  latency_mode: '3'
